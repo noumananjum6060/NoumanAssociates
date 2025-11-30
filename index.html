@@ -1403,6 +1403,35 @@
                     <span class="flex-1 break-all">linkedin.com/in/noumananjum6060</span>
                   </a>
                 </li>
+                <li>
+                  <a
+                    href="https://pk.linkedin.com/company/nouman-associates"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center gap-2 hover:text-primary transition-colors"
+                  >
+                    <span
+                      class="inline-flex w-8 h-8 rounded-full bg-primary/10 items-center justify-center flex-shrink-0"
+                    >
+                      <!-- Globe / website icon -->
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="w-4 h-4 text-primary"
+                      >
+                        <circle cx="12" cy="12" r="10" />
+                        <line x1="2" y1="12" x2="22" y2="12" />
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                      </svg>
+                    </span>
+                    <span class="flex-1 break-all">linkedin.com/company/nouman-associates</span>
+                  </a>
+                </li>
               </ul>
             </div>
           </div>
@@ -1543,7 +1572,7 @@
       if (appsStrip) {
         let scrollPos = 0;
         const maxScroll = () => appsStrip.scrollWidth - appsStrip.clientWidth;
-        const speed = 0.5; // pixels per frame
+        const speed = 1; // pixels per frame (slightly faster)
 
         function step() {
           if (maxScroll() <= 0) return;
